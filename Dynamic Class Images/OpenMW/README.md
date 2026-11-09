@@ -35,5 +35,7 @@ OpenMW does not expose the class selection menu. So the class images will not li
 Version 1.1.0
 - Made the Uncapper and Stats Window Extender integrations optional
 
+Version 1.0.1
+- Fix generated class image
 Version 1.0.0
 - Initial release

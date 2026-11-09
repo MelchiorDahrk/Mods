@@ -96,8 +96,10 @@ return function(size, fallbackPath)
         return nil
     end
 
-    local classId = types.NPC.record(self).class:lower()
-    local class = types.NPC.classes.record(classId)
+    local classRecordId = types.NPC.record(self).class
+    -- OpenMW's generated record IDs have a case-sensitive prefix.
+    local class = types.NPC.classes.record(classRecordId)
+    local classId = classRecordId:lower()
     local override = 'textures/levelup/' .. classId .. '.dds'
     if vfs.fileExists(override) then return widget(size, { image(override) }) end
 
