@@ -10,7 +10,10 @@ end
 
 event.register("initialized", function()
     dofile("md.ww.achievements.interop")
+    dofile("md.ww.ashfall.interop")
     dofile("md.ww.music.music")
-    dofile("md.ww.ssqn.interop")
-    dofile("md.ww.tooltips.interop")
+    local setupSSQN = dofile("md.ww.ssqn.interop")
+    setupSSQN()
+    local setupTooltips = dofile("md.ww.tooltips.interop")
+    setupTooltips()
 end)

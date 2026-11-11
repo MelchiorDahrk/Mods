@@ -1,1 +1,2 @@
-mdWW_DisableInDagonFel_s  = journal mdWW_Journal 0-20
+mdWW_LarkDF_Dock_s = global mdWW_LarkDock 0
+mdWW_LarkFG_Dock_s = global mdWW_LarkDock 1

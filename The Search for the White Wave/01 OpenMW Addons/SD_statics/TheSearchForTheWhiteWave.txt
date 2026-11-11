@@ -1,0 +1,4 @@
+RecordID	StaticType	Allow	P1	P2	P3	P4
+Sea of Ghosts, The White Wave	cell	true	-10	isExterior=true	climateType=cold
+Sea of Ghosts, Icy Cave	cell	true		isIceCave=true	isCave=true	climateType=cold
+mdWW_Light_Pitfire	heatsource	true	500	10	8

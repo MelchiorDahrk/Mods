@@ -7,7 +7,7 @@ Themes: Dangers of Vvardenfell - Sea of Ghosts - Birds of a Feather Flock Togeth
 A scientific expedition headed into the Sea of Ghosts has failed to report on their progress. An investigator from the Imperial Navy has been dispatched to locate the White Wave and is looking for a hand. Join his crew to unravel what happened to the White Wave in the frozen northern waters...
 
 ## Playing the plugin:
-Talk to Devos Artarian at the Dagon Fel docks.
+Talk to Devos Artarian at the Dagon Fel docks or at Fort Ghostmoth (if that mod is active).
 
 
 ## Features:
@@ -18,6 +18,8 @@ Earn a unique keepsake at the end of the quest
 
 
 ## Compatibility
+If Fort Ghostmoth is installed, then the Silver Lark will move there instead of Dagon Fel.
+
 Temporarily adds a ship to Dagon Fel but it is removed when the quest starts. May conflict with any mods which move the Dagon Fel docks location.
 
 Note that the galleon and cutter sets included in this mod are free to use but will be properly included in the next OAAB_Data update with additional fixes. This mod will be updated at that time to no longer include those assets.
@@ -36,6 +38,7 @@ This mod has been playtested in both the vanilla (MGE XE, MWSE, MCP) and OpenMW 
 01 OpenMW Addons - includes:
 	SSQN support
 	interop for 2 custom achievements (requires OpenMW Achievements 3.0.0 or later)
+	optional Sun's Dusk support for the Sea of Ghosts climate and pitfire warmth
 02 HD Textures
 03 Music (OpenMW - S3maphore) - Requires S3maphore
 04 Silent Voices - Removes the voiced lines from the mod.
@@ -68,6 +71,7 @@ Then you are free to copy and redistribute the material for use in The Elder Scr
 1.4 - Slightly moved Devos and his rowboat in Dagon Fel for compatibility with Sheogorad - Groves of the North. Added OpenMW SSQN support. Added more weather types to the Sea of Ghosts region. Added custom music for the new cells (support for both OpenMW and MWSE). Added lots more sound emitters to cells to improve ambiance. Cleaned plugin.
 1.5 - MWSE version no longer requires MUSE to play music. Fixed incorrect encoding on music mp3s. Fixed SSQN icon path. Fixed travel script functionality in OpenMW. Fixed some placement of some barrels in the icy cave with the latest OAAB_Data. Added new secret to the Sea of Ghosts area. Added 2 custom achievements (requires MWSE + The Achievement Framework).
 1.6 - Updated S3maphore script for the latest version of that mod. Added option to remove voiced lines. Added OpenMW Achievements support. Updated archive to clarify mge3 folder installation. Fixed MWSE tooltips interop.
+1.7 - Remastered voice lines (still optional). Added more detail to the exterior of the White Wave. If Fort Ghostmoth 1.5+ is installed, the Silver Lark will move there instead of Dagon Fel (you can hear a rumor about it in Dagon Fel). Added option to silence dialogue menu voices (leaves "hello" voice lines outside of dialogue). Added interops for Ashfall and Sun's Dusk (along with a new heat source near the Silver Lark). Added fallback if the player tells Devos to "wait" during their search. Added a method to rescue Red-Throat if Devos dies, if you come prepared. Fixed SSQN and Tooltips Complete initialization in MWSE.
 
 
 
