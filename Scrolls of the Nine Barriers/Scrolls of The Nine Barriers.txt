@@ -1,0 +1,85 @@
+Scrolls of The Nine Barriers
+============================
+by Melchior Dahrk
+Version 2.3
+
+
+Description
+============================
+
+This mod does several things:
+1) Adds the previously missing Scroll of The Seventh Barrier and Scroll of The Eighth Barrier to the scrolls leveled list (As of 2.0, these scrolls are now contained in OAAB_Data but added to the world by this mod. Making it easier for modders to place copies in their own mods!)
+2) Replaces all vanilla instances of the Scroll of The Ninth Barrier with copies of the 7th and 8th
+3) Adds a quest to retrieve the new scroll of the 9th barrier
+4) Changes all barrier scroll enchantments to match their spell counterparts. In the vanilla game, the scrolls are 1/2 the power of the spells - this mod doubles the power of the enchantments to match the spells which correspond nicely to their names - e.g. First Barrier is 10pts and Second Barrier is 20pts, etc.
+5) Adds a new Leveled list for the barrier scrolls to make each subsequent level rarer. So first barrier will be highest chance of appearing and eighth will be rarest. 
+6) Scroll prices have been rebalanced to align with their names and new enchantment power as well (e.g. First is worth 111, Fifth is 555, etc).
+
+New in version 1.1 - flavor text
+1) Adds flavor text to all 9 scrolls; shown in the tooltip when you look at them
+2) Optional lore or intelligence requirement to identify the scroll flavor text (when unidentified, it shows the daedric text of the scroll)
+3) Includes Mod Configuration Menu to toggle this option on/off
+4) Requires MWSE 2.1 Nightly and the latest MGE XE (0.10.1 or later)
+
+
+Making the Scroll of The Ninth Barrier more unique was inspired by its oxymoronic flavor text "THE NINTH BARRIER CANNOT EXIST!". In my own head canon, the barriers correspond to certain natural boundaries in the universe (aurbis) of The Elder Scrolls and the scrolls harness this power to protect the caster/invoker:
+
+1st - matter|man	
+2nd - matter|mundus
+3rd - man|mundus	
+4th - man|oblivion
+5th - man|aetherius
+6th - mundus|oblivion
+7th - mundus|aetherius
+8th - oblivion|aetherius
+9th - aurbis|void
+
+The 9th barrier "cannot exist" because crossing the barrier between the aurbis and the void involves understanding the nature of the sleeping godhead or awakening oneself.
+
+
+Playing The Mod
+============================
+Talk to someone in the Caldera, Guild of Mages about "someone in particular" to start the quest.
+
+
+Recommended Mods
+============================
+Mage Robes - includes a patch to give Minal her own mage robe.
+Caldera Mages Guild Expanded and Magical Missions - to make the Caldera guildhall more lively.
+
+
+Installation
+============================
+Requires merged leveled lists
+
+The base mod has no mod requirements
+
+Optional
+Flavor Text
+===========
+Manually install the MWSE folder to the Data Files directory.
+
+MGE XE 0.10.1 or later: https://www.nexusmods.com/morrowind/mods/41102
+MWSE 2.1 nightly (install 2nd): http://nullcascade.com/mwse/mwse-dev.zip
+
+
+Compatibility
+============================
+No known compatibility issues
+
+
+Changelog
+============================
+V1.0	Initial release
+V1.1	Added optional flavor text (MWSE)
+V1.2	Improved rewards for returning scrolls to Minal
+V1.3	Some minor dialogue cleaning
+V1.4	Marked quest as finished in journal upon completion. Minor dialogue tweaks.
+V1.5	Fixed Minal not moving to her first location if you talk to Folms before returning to Ghorak Manor. Added an additional topic to help kick off the quest for new players. Fixed filtering on Minal's greeting. Fixed some things if the player has all of the scrolls before Minal has a chance to leave her first location. Gave Minal some more greetings. Gave Folms Mirel a filler topic about Minal. Streamlined Creeper's dialogue. Cleaned dialogue.
+V1.5b	Fixed Journal error
+V1.6	Some dialogue cleanup. Replaced deprecated "tes3.getGMST" with "tes3.findGMST" in MWSE patch.
+V1.6b	Fixed the MWSE update from 1.6.
+V2.0	Added dependency to OAAB_Data. 7th and 8th barrier scrolls now pull from OAAB_Data 1.15.0 and later. Fixed some minor dialogue issues.
+V2.1	Cleaned mod. Made the mod work with SSQN out of the box. Added mysticism effect to Minal when she teleports. Made the scroll of the ninth barrier model use vanilla textures.
+V2.2	Gave activators EditorMarker meshes to improve compatibility. Fixed script that removes 9th Barrier scroll from Hlendrisa Seleth. Added patch for The Magic Rock of Maar Gan. Added fomod.
+V2.3	Added patch for Maar Gan - Town of Pilgrimage.

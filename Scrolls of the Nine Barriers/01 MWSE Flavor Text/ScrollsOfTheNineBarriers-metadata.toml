@@ -1,0 +1,19 @@
+[package]
+name = "Scrolls of The Nine Barriers"
+description = "This is the mod you didn't know you needed which overhauls the Scrolls of The Nine Barriers in Morrowind (e.g. Scroll of The First Barrier, Scroll of The Second Barrier, etc). This mod adds the missing 7th and 8th barrier scrolls, adds a quest to find the (now rare) 9th barrier scroll, adds new lore surrounding The Nine Barriers, and much more!"
+homepage = "https://www.nexusmods.com/morrowind/mods/45831"
+authors = [
+	"Melchior Dahrk",
+]
+version = "2.2"
+
+[dependencies]
+assets = [ 
+	"Scrolls of The Nine Barriers.ESP",
+	"Icons/md_barrier",
+	"Meshes/md_barrier",
+]
+
+[dependencies.mods."OAAB_Data"]
+version = ">=2.2.2"
+url = "https://www.nexusmods.com/morrowind/mods/49042"
