@@ -1,0 +1,37 @@
+The Cottage
+by Melchior Dahrk
+Version 2.1
+
+This mod adds a cozy little cottage on the outskirts of Gnisis. The previous owner has vacated the premises, so it is (conveniently!) yours for the taking. There is a little bit of immersive scripted behavior to go with the mod and the token explanatory note. But this is mostly just a simple house mod which I made after finding the free-to-use cottage model. I created the interior for the cottage myself and adapted it to work with Glow in the Dahrk﻿.
+
+
+===Installation===
+This mod requires OAAB_Data which can be downloaded from Nexus here: https://www.nexusmods.com/morrowind/mods/49042
+
+
+===Compatibility===
+Will conflict with any mod which uses this same spot.
+
+
+===Permissions===
+You are free to:
+Adapt - remix, transform, and build upon the material
+
+Under the following terms:
+Attribution - You must give appropriate credit.
+Non-Commercial - You may not use the material for commercial purposes (i.e. no payment of monetary compensation as a condition for the download).
+
+If author(s) is/are not able to be contacted through a reasonable effort,
+Then you are free to copy and redistribute the material for use in The Elder Scrolls III: Morrowind
+
+
+===Credits===
+Cottage exterior model and texture by bobjh
+High resolution texture by Vegetto!
+
+
+===Changelog===
+- V1.0 : Initial release
+- V1.1 : Added northmarker
+- V2.0 : Added optional hi-res texture by Vegetto
+- V2.1 : Fixed camera clipping through doorways. Updated for GitD3 compatibility. Replaced iron waraxe with OAAB wood axe. Made the high res texture the default (the original was way too blurry!)
