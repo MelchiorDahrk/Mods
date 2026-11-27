@@ -1,6 +1,6 @@
 The Cottage
 by Melchior Dahrk
-Version 2.1
+Version 2.2
 
 This mod adds a cozy little cottage on the outskirts of Gnisis. The previous owner has vacated the premises, so it is (conveniently!) yours for the taking. There is a little bit of immersive scripted behavior to go with the mod and the token explanatory note. But this is mostly just a simple house mod which I made after finding the free-to-use cottage model. I created the interior for the cottage myself and adapted it to work with Glow in the Dahrk﻿.
 
@@ -15,14 +15,17 @@ Will conflict with any mod which uses this same spot.
 
 ===Permissions===
 You are free to:
-Adapt - remix, transform, and build upon the material
+* Adapt - Remix, transform, and build upon the material, and distribute the resulting work.
 
 Under the following terms:
-Attribution - You must give appropriate credit.
-Non-Commercial - You may not use the material for commercial purposes (i.e. no payment of monetary compensation as a condition for the download).
+*  Attribution - You must give appropriate credit to the original author(s).
+* Non-Commercial - You may not use the material for commercial purposes (i.e. require payment or other monetary compensation as a condition of download or access).
+* Non-Compilation - You may not redistribute the material as part of a mod compilation, collection, modpack, or merged mod. Such projects may instead list the original mod as a separate requirement.
+* Original Use - You must use the material in a substantially original manner. You may not redistribute the material, whether modified or unmodified, in a mod that serves substantially the same purpose or applies the material in substantially the same manner as the original mod. For example, a model or texture replacer may not be repurposed as another replacer for the same object.
 
-If author(s) is/are not able to be contacted through a reasonable effort,
-Then you are free to copy and redistribute the material for use in The Elder Scrolls III: Morrowind
+Exceptions:
+* Exceptions to these terms may be granted with the explicit permission of the original author(s).
+* If the original author(s) cannot be contacted through reasonable efforts, you are free to copy and redistribute the original, unmodified mod for preservation purposes and for use in The Elder Scrolls III: Morrowind. All other restrictions remain in effect.
 
 
 ===Credits===
@@ -35,3 +38,4 @@ High resolution texture by Vegetto!
 - V1.1 : Added northmarker
 - V2.0 : Added optional hi-res texture by Vegetto
 - V2.1 : Fixed camera clipping through doorways. Updated for GitD3 compatibility. Replaced iron waraxe with OAAB wood axe. Made the high res texture the default (the original was way too blurry!)
+- V2.2 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added fomod.
