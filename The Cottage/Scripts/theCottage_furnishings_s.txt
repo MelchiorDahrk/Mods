@@ -1,0 +1,94 @@
+Begin theCottage_furnishings_s
+
+short installedSet
+short layoutReady
+
+if ( layoutReady == 1 )
+    if ( installedSet == theCottage_furnishingSet )
+        return
+    endif
+endif
+
+if ( theCottage_furnishingSet == 1 )
+    "theCottage_mossRug"->Enable
+    "theCottage_mossBed"->Enable
+    "theCottage_mossChair"->Enable
+    "theCottage_mossCurtainL01"->Enable
+    "theCottage_mossCurtainR01"->Enable
+    "theCottage_mossCurtainL02"->Enable
+    "theCottage_mossCurtainR02"->Enable
+    "theCottage_mossCurtainL03"->Enable
+    "theCottage_mossCurtainR03"->Enable
+    "theCottage_mossCurtainL04"->Enable
+    "theCottage_mossCurtainR04"->Enable
+else
+    "theCottage_mossRug"->Disable
+    "theCottage_mossBed"->Disable
+    "theCottage_mossChair"->Disable
+    "theCottage_mossCurtainL01"->Disable
+    "theCottage_mossCurtainR01"->Disable
+    "theCottage_mossCurtainL02"->Disable
+    "theCottage_mossCurtainR02"->Disable
+    "theCottage_mossCurtainL03"->Disable
+    "theCottage_mossCurtainR03"->Disable
+    "theCottage_mossCurtainL04"->Disable
+    "theCottage_mossCurtainR04"->Disable
+endif
+
+if ( theCottage_furnishingSet == 2 )
+    "theCottage_russetRug"->Enable
+    "theCottage_russetBed"->Enable
+    "theCottage_russetChair"->Enable
+    "theCottage_russetCurtainL01"->Enable
+    "theCottage_russetCurtainR01"->Enable
+    "theCottage_russetCurtainL02"->Enable
+    "theCottage_russetCurtainR02"->Enable
+    "theCottage_russetCurtainL03"->Enable
+    "theCottage_russetCurtainR03"->Enable
+    "theCottage_russetCurtainL04"->Enable
+    "theCottage_russetCurtainR04"->Enable
+else
+    "theCottage_russetRug"->Disable
+    "theCottage_russetBed"->Disable
+    "theCottage_russetChair"->Disable
+    "theCottage_russetCurtainL01"->Disable
+    "theCottage_russetCurtainR01"->Disable
+    "theCottage_russetCurtainL02"->Disable
+    "theCottage_russetCurtainR02"->Disable
+    "theCottage_russetCurtainL03"->Disable
+    "theCottage_russetCurtainR03"->Disable
+    "theCottage_russetCurtainL04"->Disable
+    "theCottage_russetCurtainR04"->Disable
+endif
+
+if ( theCottage_furnishingSet == 3 )
+    "theCottage_ashRug"->Enable
+    "theCottage_ashBed"->Enable
+    "theCottage_ashChair"->Enable
+    "theCottage_ashCurtainL01"->Enable
+    "theCottage_ashCurtainR01"->Enable
+    "theCottage_ashCurtainL02"->Enable
+    "theCottage_ashCurtainR02"->Enable
+    "theCottage_ashCurtainL03"->Enable
+    "theCottage_ashCurtainR03"->Enable
+    "theCottage_ashCurtainL04"->Enable
+    "theCottage_ashCurtainR04"->Enable
+else
+    "theCottage_ashRug"->Disable
+    "theCottage_ashBed"->Disable
+    "theCottage_ashChair"->Disable
+    "theCottage_ashCurtainL01"->Disable
+    "theCottage_ashCurtainR01"->Disable
+    "theCottage_ashCurtainL02"->Disable
+    "theCottage_ashCurtainR02"->Disable
+    "theCottage_ashCurtainL03"->Disable
+    "theCottage_ashCurtainR03"->Disable
+    "theCottage_ashCurtainL04"->Disable
+    "theCottage_ashCurtainR04"->Disable
+endif
+
+set installedSet to theCottage_furnishingSet
+set layoutReady to 1
+
+End theCottage_furnishings_s
+
