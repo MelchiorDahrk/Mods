@@ -12,8 +12,9 @@ This mod requires OAAB_Data which can be downloaded from Nexus here: https://www
 ===Features===
 * Gardening - Activate Fertile Soil plot and choose an ingredient from your inventory to plant. Ingredients regrow every 7 days.
 * Mushroom cultivation - Activate the Log behind the cottage to grow a mushroom ingredient. Mushrooms regrow every 7 days.
-* Custom orders - Activate the Drop Box outside the cottage to repaint it for 200 gold, restore the original finish for free, or change the soft furnishings.
-* Soft furnishings - The cottage comes with Moss. Russet and Ash each cost 1,000 gold to unlock. Switch between any sets you own for free.
+* Custom orders - Activate the Drop Box outside the cottage to repaint it for 200 gold, restore the original finish for free, or change the soft furnishings or overmantel.
+* Soft furnishings - The cottage comes with Moss. Russet and Ash each cost 500 gold to unlock. Switch between any sets you own for free.
+* Overmantel - Choose a tapestry or a trophy mount. The original tapestry is included. The three alternatives each cost 50 gold to unlock. Switch between any designs you own for free. Trophy mounts are free once you have slain a beast that qualifies for that mount.
 
 
 ===Compatibility===
