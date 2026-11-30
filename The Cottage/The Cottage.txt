@@ -6,7 +6,9 @@ This mod adds a cozy little cottage on the outskirts of Gnisis. The previous own
 
 
 ===Installation===
-This mod requires OAAB_Data which can be downloaded from Nexus here: https://www.nexusmods.com/morrowind/mods/49042
+This mod requires OAAB_Data and Tamriel_Data.
+
+Use the included fomod to install this mod with the mod installer of your choice. Or, for manual installation, this archive is set up using the BAIN archive format.
 
 
 ===Features===
@@ -14,12 +16,13 @@ This mod requires OAAB_Data which can be downloaded from Nexus here: https://www
 * Mushroom cultivation - Activate the Log behind the cottage to grow a mushroom ingredient. Mushrooms regrow every 7 days.
 * Custom orders - Use the letterbox outside the cottage to purchase various customization options.
 * Resting bonus - Sleep in the cottage with the fire lit and you'll receive a boon.
+* Achievements - Eight achievements are available with The Achievement Framework on MWSE or OpenMW Achievements.
 
 
 ===Addons===
 * Saturalia at The Cottage - With "Gluhwein 2022 - Seyda Neen" installed, Saturalia will come to The Cottage every Evening Star.
 * Tea Mod - With Stuporstar's The Tea Mod (or Randompal's moved version) installed, some tea supplies will appear in The Cottage.
-* Cat Companion - If you leave the door unlocked to The Cottage, there's a chance a friendly cat will move in. Credits to Emma for Companionable Cats (not required).
+* Cat Companion - If you leave the door unlocked to The Cottage, there's a chance a friendly cat will move in. Credits to Emma for Companionable Cats (not required, do not use both mods together).
 
 
 ===Compatibility===
@@ -51,4 +54,4 @@ High resolution texture by Vegetto!
 - V1.1 : Added northmarker
 - V2.0 : Added optional hi-res texture by Vegetto
 - V2.1 : Fixed camera clipping through doorways. Updated for GitD3 compatibility. Replaced iron waraxe with OAAB wood axe. Made the high res texture the default (the original was way too blurry!)
-- V3.0 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added plantable garden and mushroom cultivation (use the fertile soil and log outside). Added in-game customization options (use the letterbox outside). Added Saturalia at The Cottage addon (requires Gluhwein 2022 - Seyda Neen). Added random consequences to leaving the door unlocked. Added a boon to sleeping in the cottage with a lit fire (upgradeable after using enough times). Added Tea Mod addon which adds a teapot and tea supplies (Requires Stuporstar's The Tea Mod). Added sound effects to interactions. Exterior windows will no longer light with Glow in the Dahrk if the fire is unlit. Added walking access to the nearby water for the fishermen and divers. Added fomod.
+- V3.0 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added plantable garden and mushroom cultivation (use the fertile soil and log outside). Added in-game customization options (use the letterbox outside). Added Saturalia at The Cottage addon (requires Gluhwein 2022 - Seyda Neen). Added random consequences to leaving the door unlocked. Added a boon to sleeping in the cottage with a lit fire (upgradeable after using enough times). Added Tea Mod addon which adds a teapot and tea supplies (Requires Stuporstar's The Tea Mod). Added sound effects to interactions. Exterior windows will no longer light with Glow in the Dahrk if the fire is unlit. Added 8 achievements (if using the OpenMW or MWSE achievement mods). Added walking access to the nearby water for the fishermen and divers. Added fomod.
