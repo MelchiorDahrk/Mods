@@ -16,6 +16,12 @@ This mod requires OAAB_Data which can be downloaded from Nexus here: https://www
 * Resting bonus - Sleep in the cottage with the fire lit and you'll receive a boon.
 
 
+===Addons===
+* Saturalia at The Cottage - With "Gluhwein 2022 - Seyda Neen" installed, Saturalia will come to The Cottage every Evening Star.
+* Tea Mod - With Stuporstar's The Tea Mod (or Randompal's moved version) installed, some tea supplies will appear in The Cottage.
+* Cat Companion - If you leave the door unlocked to The Cottage, there's a chance a friendly cat will move in. Credits to Emma for Companionable Cats (not required).
+
+
 ===Compatibility===
 Will conflict with any mod which uses this same spot.
 
@@ -45,4 +51,4 @@ High resolution texture by Vegetto!
 - V1.1 : Added northmarker
 - V2.0 : Added optional hi-res texture by Vegetto
 - V2.1 : Fixed camera clipping through doorways. Updated for GitD3 compatibility. Replaced iron waraxe with OAAB wood axe. Made the high res texture the default (the original was way too blurry!)
-- V3.0 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added plantable garden and mushroom cultivation (use the fertile soil and log outside). Added in-game customization options (use the letterbox outside). Added Saturalia at The Cottage addon (requires Gluhwein 2022 - Seyda Neen). Added random consequences to leaving the door unlocked. Added a boon to sleeping in the cottage with a lit fire (upgradeable after using enough times). Added sound effects to interactions. Exterior windows will no longer light with Glow in the Dahrk if the fire is unlit. Added fomod.
+- V3.0 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added plantable garden and mushroom cultivation (use the fertile soil and log outside). Added in-game customization options (use the letterbox outside). Added Saturalia at The Cottage addon (requires Gluhwein 2022 - Seyda Neen). Added random consequences to leaving the door unlocked. Added a boon to sleeping in the cottage with a lit fire (upgradeable after using enough times). Added Tea Mod addon which adds a teapot and tea supplies (Requires Stuporstar's The Tea Mod). Added sound effects to interactions. Exterior windows will no longer light with Glow in the Dahrk if the fire is unlit. Added fomod.
