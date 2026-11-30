@@ -129,7 +129,7 @@ local function refreshCell(cell, dt)
                         for _, ref in ipairs(puddles) do ignore[#ignore + 1] = ref end
                         local hit = tes3.rayTest {
                             position = landing + up * (32 * keg.scale),
-                            direction = -1 * up,
+                            direction = -up,
                             maxDistance = 4096,
                             ignore = ignore,
                             returnNormal = true,

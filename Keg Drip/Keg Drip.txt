@@ -70,6 +70,9 @@ NullCascade for all of his work on MWSE 2.0
 
 Changes
 ==============================
+Version 2.1
+- Fixed MWSE code error
+
 Version 2.0
 - Added OpenMW support
 - Place separate drip effects instead of replacing kegs
