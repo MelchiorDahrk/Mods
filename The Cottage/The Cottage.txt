@@ -1,6 +1,6 @@
 The Cottage
 by Melchior Dahrk
-Version 2.2
+Version 3.0
 
 This mod adds a cozy little cottage on the outskirts of Gnisis. The previous owner has vacated the premises, so it is (conveniently!) yours for the taking. There is a little bit of immersive scripted behavior to go with the mod and the token explanatory note. But this is mostly just a simple house mod which I made after finding the free-to-use cottage model. I created the interior for the cottage myself and adapted it to work with Glow in the Dahrk﻿.
 
@@ -13,6 +13,8 @@ This mod requires OAAB_Data which can be downloaded from Nexus here: https://www
 * Gardening - Activate Fertile Soil plot and choose an ingredient from your inventory to plant. Ingredients regrow every 7 days.
 * Mushroom cultivation - Activate the Log behind the cottage to grow a mushroom ingredient. Mushrooms regrow every 7 days.
 * Custom orders - Use the letterbox outside the cottage to purchase various customization options.
+* Resting bonus - Sleep in the cottage with the fire lit and you'll receive a boon.
+
 
 ===Compatibility===
 Will conflict with any mod which uses this same spot.
@@ -43,4 +45,4 @@ High resolution texture by Vegetto!
 - V1.1 : Added northmarker
 - V2.0 : Added optional hi-res texture by Vegetto
 - V2.1 : Fixed camera clipping through doorways. Updated for GitD3 compatibility. Replaced iron waraxe with OAAB wood axe. Made the high res texture the default (the original was way too blurry!)
-- V2.2 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added plantable garden and mushroom cultivation. Added in-game customization options. Added Saturalia at The Cottage addon (requires Gluhwein 2022 - Seyda Neen). Added fomod.
+- V3.0 : Made HD texture optional again. Improved Glow in the Dahrk functionality. Added plantable garden and mushroom cultivation (use the fertile soil and log outside). Added in-game customization options (use the letterbox outside). Added Saturalia at The Cottage addon (requires Gluhwein 2022 - Seyda Neen). Added random consequences to leaving the door unlocked. Added a boon to sleeping in the cottage with a lit fire (upgradeable after using enough times). Added sound effects to interactions. Exterior windows will no longer light with Glow in the Dahrk if the fire is unlit. Added fomod.
