@@ -1,0 +1,3 @@
+GLOBAL: scripts/oxa/global.lua
+PLAYER: scripts/oxa/player.lua
+CUSTOM: scripts/oxa/racer.lua
